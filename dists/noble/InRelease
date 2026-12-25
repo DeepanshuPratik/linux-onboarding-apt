@@ -4,26 +4,26 @@ Hash: SHA512
 Origin: linux-onboarding
 Label: linux-onboarding
 Codename: noble
-Date: Sun, 13 Sep 2026 13:30:26 UTC
+Date: Fri, 25 Dec 2026 14:58:21 UTC
 Architectures: amd64
 Components: main
 Description: Apt repository for linux-onboarding
 MD5Sum:
- a6376eaef782960b68348608a445ca11 2578 main/binary-amd64/Packages
- 380d83471bacd6b7f84266fe2e596bc4 1207 main/binary-amd64/Packages.gz
+ 5aaa0072c7640f19ec50085eb7d05cb8 2623 main/binary-amd64/Packages
+ aa34652ce89230a76ff8a1bf6a000617 1232 main/binary-amd64/Packages.gz
  a444ec00a94daf4a1b7475fb1653fcbe 134 main/binary-amd64/Release
 SHA1:
- 2b989d6c44eeb7c22a5c2e7f3e8b6a9788057542 2578 main/binary-amd64/Packages
- 2b2c2c90f80691fea7b91d91af101565f93ef9ba 1207 main/binary-amd64/Packages.gz
+ 8ea105262ee77dfa3efeb06472bbd22d34625f7d 2623 main/binary-amd64/Packages
+ 4f4965845890ce4a1e8aca502359b49f6befbce8 1232 main/binary-amd64/Packages.gz
  581f1da28f83d61084361b4631cf93a8c23dc7b4 134 main/binary-amd64/Release
 SHA256:
- 0853a690280fda87436b28fce4e544cb55d6189e6639657624826a4c478a3cf4 2578 main/binary-amd64/Packages
- 436f931fdab14ba964498f90c3bba0544eaf5f1e8be8c2e7918207f7abc50821 1207 main/binary-amd64/Packages.gz
+ 6ab8a99ef5ad6aeea22a28333c9cb0d62c34cf73ce6eb7748861ac99e71d642b 2623 main/binary-amd64/Packages
+ 962ef4fa91103118406566a84351aba90ad496da945384c220285d23ba10908a 1232 main/binary-amd64/Packages.gz
  d3528ba9c1d22a87f4cc65df2f941c23c69c1c24c49f4dc6e8ad076380631f4d 134 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSCl6Nl1gJWI3w/bfttqd0XD4d46QUCaqalegAKCRBtqd0XD4d4
-6Z+DAQCOHU2RtzATaILEs5Vg4VcWjDrzgFWWTYgkoGPKJ2XCAAEA+phkuxTP9fuP
-LHGUJuECOldbCRxaYl4J/y9X+Ybw3AQ=
-=BPTp
+iHUEARYKAB0WIQSCl6Nl1gJWI3w/bfttqd0XD4d46QUCay6EjgAKCRBtqd0XD4d4
+6U7pAQDsMeF7dn4T6GLUsvS86QWgtIaS7eetaFHfINfTairdsgD9GRG/WdKcKnyN
+p5R7lO7ncycp/qHXjlWzpZOTRDWd0wo=
+=ex7Y
 -----END PGP SIGNATURE-----
